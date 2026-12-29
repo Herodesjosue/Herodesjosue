@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="40" viewBox="0 0 900 40" role="img" aria-label="Tech stack marquee">
+  <defs>
+    <linearGradient id="fade-l-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#131414" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#131414" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fade-r-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#131414" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#131414" stop-opacity="1"/>
+    </linearGradient>
+    <clipPath id="clip-dark">
+      <rect x="0" y="0" width="900" height="40" rx="8"/>
+    </clipPath>
+    <style>
+      @keyframes scrollTrack {
+        from { transform: translateX(0); }
+        to { transform: translateX(-1960px); }
+      }
+      .track { animation: scrollTrack 32s linear infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .track { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#clip-dark)">
+    <rect x="0.5" y="0.5" width="899" height="39" rx="8" fill="#131414" stroke="#26282A"/>
+    <g class="track">
+      <text x="0" y="24" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" letter-spacing="1.8" fill="#A3A3A3">REACT.JS  ·  NEXT.JS  ·  TYPESCRIPT  ·  NODE.JS  ·  FASTIFY  ·  NESTJS  ·  GRAPHQL  ·  PRISMA ORM  ·  POSTGRESQL  ·  MONGODB  ·  SUPABASE  ·  REACT NATIVE  ·  GSAP  ·  THREE.JS  ·  WEBGL  ·  TAILWIND CSS  ·  ZUSTAND  ·  DOCKER  ·  AWS S3  ·  GITHUB ACTIONS  ·  VITEST  ·  CLAUDE CODE  ·  </text>
+      <text x="1960" y="24" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" letter-spacing="1.8" fill="#A3A3A3">REACT.JS  ·  NEXT.JS  ·  TYPESCRIPT  ·  NODE.JS  ·  FASTIFY  ·  NESTJS  ·  GRAPHQL  ·  PRISMA ORM  ·  POSTGRESQL  ·  MONGODB  ·  SUPABASE  ·  REACT NATIVE  ·  GSAP  ·  THREE.JS  ·  WEBGL  ·  TAILWIND CSS  ·  ZUSTAND  ·  DOCKER  ·  AWS S3  ·  GITHUB ACTIONS  ·  VITEST  ·  CLAUDE CODE  ·  </text>
+    </g>
+    <rect x="1" y="1" width="76" height="38" fill="url(#fade-l-dark)"/>
+    <rect x="823" y="1" width="76" height="38" fill="url(#fade-r-dark)"/>
+  </g>
+</svg>

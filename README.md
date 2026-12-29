@@ -1,44 +1,104 @@
-# 🚀 Full Stack Developer
+<div align="center">
+  <a href="https://herodes.tech">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+      <img alt="Herodes Lugo — Creative Full Stack Developer" src="./assets/hero-light.svg" width="100%" />
+    </picture>
+  </a>
+</div>
 
-Full Stack Developer focused on building scalable architectures and high-performance digital products. I specialize in the modern JavaScript ecosystem, combining robust backend logic with immersive, interactive frontend experiences.
+<p align="center">
+  <a href="https://herodes.tech"><strong>HERODES.TECH</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/herodeslugo/"><strong>LINKEDIN</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://x.com/Josue797AS"><strong>X</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="mailto:herodeslugo@gmail.com"><strong>EMAIL</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://herodes.tech/pdf/herodes-lugo-resume.pdf"><strong>RESUME (EN)</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://herodes.tech/pdf/herodes-lugo-cv.pdf"><strong>CV (ES)</strong></a>
+</p>
 
-**Development Philosophy:** ✨ *Clean Code* by default | ⚡ *Performance* oriented | 🎨 *Creative UX/UI* as a priority
+<p align="center">
+  <sub>
+    I build complete web products, from the interface to the database.<br />
+    Worked on the frontend of DeFi &amp; trading platforms, and across fintech, education, and real estate products.
+  </sub>
+</p>
 
----
+<br />
 
-### 🛠️ Core Tech Stack
+<div align="center">
+  <a href="https://herodes.tech/en#filosofia">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/approach-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/approach-light.svg" />
+      <img alt="02 — Approach: How I work" src="./assets/approach-light.svg" width="100%" />
+    </picture>
+  </a>
+</div>
 
-| Category | Technologies |
-| :--- | :--- |
-| **Frontend** | React.js, Next.js, Tailwind CSS, Zustand, Bootstrap |
-| **Creative & Motion** | **GSAP (GreenSock)**, **Three.js (Basic)**, WebGL/GLSL |
-| **Mobile** | React Native |
-| **Backend** | Node.js, NestJS, GraphQL, Prisma ORM |
-| **Database** | PostgreSQL, MongoDB, Supabase |
-| **Tooling** | Git, API Integration, Technical SEO, Software Architecture |
+<br />
 
----
+### `03 — TECHNOLOGIES`
 
-### 💻 Key Achievements & Solutions
+> *The tools I've shipped products to production with — not a list of courses.*
 
-I have led and collaborated on the full lifecycle of diverse digital products, focusing on efficiency and user engagement:
+| `#` | Category | Stack |
+| :---: | :--- | :--- |
+| `01` | **Frontend** | `React.js` · `Next.js` · `TypeScript` · `Tailwind CSS` · `Zustand` |
+| `02` | **Backend** | `Node.js` · `Fastify` · `NestJS` · `GraphQL` · `REST APIs` · `Prisma ORM` |
+| `03` | **Creative & Motion** | `GSAP` · `Three.js` · `WebGL` |
+| `04` | **Databases** | `PostgreSQL` · `MongoDB` · `Supabase` |
+| `05` | **Mobile** | `React Native` |
+| `06` | **Cloud & Testing** | `AWS S3` · `Docker` · `GitHub Actions` · `Vitest` |
+| `07` | **AI-Assisted Coding** | `Claude Code` · `Google Antigravity` · `ChatGPT` |
 
-* **Administrative Management Systems:** Architected and developed CRM and administrative platforms using **Next.js 13** and **Supabase**, significantly optimizing data handling and operational workflows.
-* **Cross-Platform Mobile Development:** Built native mobile applications for iOS and Android using **React Native**, ensuring a seamless experience and efficient shared business logic.
-* **Interactive Web Ecosystems:** Developed high-performance landing pages and web apps, integrating **GSAP** for advanced animations and **Three.js** elements to create engaging visual experiences.
-* **Scalable Backend Architectures:** Engineered robust APIs and complex business logic using **NestJS** and **GraphQL**, ensuring data integrity with **PostgreSQL** and **Prisma**.
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/marquee-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/marquee-light.svg" />
+    <img alt="Tech stack marquee" src="./assets/marquee-light.svg" width="100%" />
+  </picture>
+</div>
 
----
+<br />
 
-### 🎯 Professional Focus
+### `04 — RECENT WORK`
 
-* **Creative Frontend Expert:** Beyond functional interfaces, I leverage animation libraries and 3D elements to enhance user storytelling and engagement.
-* **Solid Backend Engineering:** Implementing efficient, secure services ready for high-traffic growth.
-* **Architectural Thinking:** I design solutions with long-term maintainability and scalability in mind, not just writing code but building systems.
+> *A selection of projects I've worked on, from landing pages and product interfaces to complete platforms. Each one details the part I built.*
 
----
+| `#` | Project | Domain | What I Built |
+| :---: | :--- | :--- | :--- |
+| `01` | **SOZIALENS** | `AI & SMM` | Full-stack (mostly frontend): campaigns, real-time chat, auth &amp; metrics dashboards · `NestJS` `Prisma` `GraphQL` `Next.js` |
+| `02` | **NEST** | `CRYPTO & WEB3` | Landing page development for a DeFi yield &amp; governance platform on Hyperliquid |
+| `03` | **GARBO** | `CYBER-SECURITY` | Landing page design &amp; development + product screen UI for real-time ARM-over-ARM mobile virtualization |
+| `04` | **[FENIX](https://www.fenixfinance.io/)** | `PERPS TRADING` | Frontend development of the DeFi app and liquidity marketplace on Blast, fully adapted to mobile &amp; desktop |
+| `05` | **[INTENTX](https://intentx.io/)** | `PERPS TRADING` | Frontend development of the core leveraged perpetuals trading module (on-chain, non-custodial) |
+| `06` | **[CREDISCORE](https://crediscore.app/)** | `FINTECH` | Full-stack from UI to DB: transactional flows, RBAC, Vitest suite &amp; high-volume query optimization (`>1s → 3ms`, `>5s → <10ms` on 1M rows) · `React` `TypeScript` `Node.js` `PostgreSQL` |
+| `07` | **VIGÍA** | `MACOS APP` | Personal end-to-end native menu-bar monitor (per-core CPU, memory, battery, thermals, Docker, cache cleaner &amp; app uninstaller) · `Swift` `SwiftUI` `Next.js 16` |
 
-### 📫 Let's Connect
-*If you are looking for a developer who views code as a tool to solve real-world problems through innovation, let's talk.*
+<p align="right">
+  <a href="https://herodes.tech/en#proyectos"><sub>EXPLORE ALL CASE STUDIES AT HERODES.TECH →</sub></a>
+</p>
 
-[🌐 Portfolio](https://portfolio-1kxr.vercel.app/) | [💼 LinkedIn](https://www.linkedin.com/in/herodeslugo/) | [📧 Email](mailto:herodeslugo@gmail.com)
+<br />
+
+<div align="center">
+  <a href="https://herodes.tech/en#contacto">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+      <img alt="05 — Contact: Got a product in mind?" src="./assets/footer-light.svg" width="100%" />
+    </picture>
+  </a>
+</div>
+
+<p align="center">
+  <sub>
+    <strong>HERODES LUGO</strong> · FULL STACK DEVELOPER · <a href="https://herodes.tech">HERODES.TECH</a>
+  </sub>
+</p>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="216" viewBox="0 0 900 216" role="img" aria-label="05 — Contact: Got a product in mind?">
+  <defs>
+    <pattern id="fgrid-light" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="rgba(10,10,10,0.045)" stroke-width="1"/>
+    </pattern>
+    <style>
+      @keyframes leadDrift {
+        0%, 100% { transform: translate(742px, 146px); }
+        50% { transform: translate(730px, 136px); }
+      }
+      .lead-cursor { animation: leadDrift 5s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .lead-cursor { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="899" height="215" rx="12" fill="#F5F5F5" stroke="#E0E0E0"/>
+  <rect x="1" y="1" width="898" height="214" rx="11.5" fill="url(#fgrid-light)"/>
+
+  <!-- Left Headline -->
+  <text x="40" y="42" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="600" letter-spacing="2.6" fill="#5E5E5E">05 — CONTACT</text>
+  <text x="40" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="52" font-weight="900" letter-spacing="-2" fill="#0A0A0A">GOT A PRODUCT</text>
+  <text x="40" y="162" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="52" font-weight="900" letter-spacing="-2" fill="#F5F5F5" stroke="#0A0A0A" stroke-width="3.6" stroke-linejoin="round" paint-order="stroke fill">IN MIND?</text>
+
+  <!-- Right CTA Panel -->
+  <text x="516" y="60" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.8" letter-spacing="0.3" fill="#5E5E5E">whether it's an mvp, a platform to scale,</text>
+  <text x="516" y="77" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.8" letter-spacing="0.3" fill="#5E5E5E">or an interface that needs rebuilding —</text>
+  <text x="516" y="98" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.8" font-weight="700" letter-spacing="1.2" fill="#0A0A0A">FROM DESIGN TO PRODUCTION.</text>
+
+  <!-- CTA Button (aligned to x=860) -->
+  <rect x="516" y="116" width="344" height="40" rx="4" fill="#0A0A0A"/>
+  <text x="688" y="140" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.8" font-weight="700" letter-spacing="1.6" fill="#F5F5F5">LET'S TALK AT HERODES.TECH  →</text>
+
+  <!-- Status line -->
+  <circle cx="522" cy="178" r="3.2" fill="#3DDC97"/>
+  <text x="533" y="181.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="600" letter-spacing="1.5" fill="#5E5E5E">AVAILABLE · 48H REPLY</text>
+
+  <!-- Lead Cursor arriving at CTA -->
+  <g class="lead-cursor" transform="translate(742, 146)">
+    <path d="M1.5 1.5 L15 6.8 L8.8 8.8 L6.8 15 Z" fill="#0A0A0A" stroke="#FFFFFF" stroke-width="1.2" stroke-linejoin="round"/>
+    <rect x="12" y="14" width="102" height="18" rx="2" fill="#0A0A0A" stroke="#E0E0E0" stroke-width="0.75"/>
+    <text x="63" y="26" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.5" font-weight="700" letter-spacing="1" fill="#FFFFFF">HERODES · LEAD</text>
+  </g>
+</svg>
